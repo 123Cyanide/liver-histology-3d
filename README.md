@@ -48,8 +48,7 @@ CODA (Kiemen et al. 2022, re-implemented).
 | 2 | 133 | 0.33 | 0.25 | 0.32 | 0.27 |
 | 3 | 181 | 0.28 | 0.24 | 0.30 | 0.57 |
 
-Note: `main.py --mode skip` of InterpolAI re-uses the wrong first image for every pair
-after the first when skip ≥ 1; step 5 therefore loads every pair explicitly.
+
 
 **Fine-tuning FILM** (test ROI not used for training, 0.46 µm/px, 1 missing section, n = 33)
 
