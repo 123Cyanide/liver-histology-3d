@@ -1,8 +1,6 @@
 # 3D liver tissue geometry from serial H&E sections
 
 Master's thesis (Heidelberg University, group of Prof. J. Hesser; supervisor Iris Kohler).
-Goal: build a realistic 3D tissue geometry from serial histology for Monte Carlo
-diffusion MRI simulation with disimpy.
 
 Data: Kartasalo et al. 2018, liver, 47 H&E sections,
 0.46 µm/px, 5 µm apart, with laser-drilled fiducials marked by two observers.
